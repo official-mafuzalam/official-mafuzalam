@@ -23,15 +23,15 @@ I build business software and run the systems behind it. My work covers the whol
 **Software**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=laravel,php,ts,vue,react,tailwind,go,kotlin&perline=8&theme=dark" />
-  <img src="https://skillicons.dev/icons?i=laravel,php,ts,vue,react,tailwind,go,kotlin&perline=8&theme=light" width="371" alt="Laravel, PHP, TypeScript, Vue, React, Tailwind CSS, Go, Kotlin" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/official-mafuzalam/official-mafuzalam/main/assets/stack-software-dark.svg" />
+  <img src="https://raw.githubusercontent.com/official-mafuzalam/official-mafuzalam/main/assets/stack-software-light.svg" width="371" alt="Laravel, PHP, TypeScript, Vue, React, Tailwind CSS, Go, Kotlin" />
 </picture>
 
 **Systems**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=linux,aws,mysql,bash,git&perline=5&theme=dark" />
-  <img src="https://skillicons.dev/icons?i=linux,aws,mysql,bash,git&perline=5&theme=light" width="229" alt="Linux, AWS, MySQL, Bash, Git" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/official-mafuzalam/official-mafuzalam/main/assets/stack-systems-dark.svg" />
+  <img src="https://raw.githubusercontent.com/official-mafuzalam/official-mafuzalam/main/assets/stack-systems-light.svg" width="229" alt="Linux, AWS, MySQL, Bash, Git" />
 </picture>
 
 ### Activity
